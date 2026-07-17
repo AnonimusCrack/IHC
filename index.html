@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamerZone Store | Tecnología y Alto Rendimiento</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">GamerZone Store</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Tecnología, Innovación y Alto Rendimiento</h1>
+                <p>Encuentra los mejores accesorios para videojuegos en un solo lugar. Para jugadores casuales, profesionales, creadores de contenido y empresas.</p>
+                <a href="#catalogo" class="btn">Explorar Productos</a>
+            </div>
+        </section>
+
+        <!-- Catálogo Section -->
+        <section id="catalogo" class="catalogo">
+            <h2>Nuestro Catálogo por Especialidad</h2>
+            <div class="grid-productos">
+                <!-- Tarjeta 1 -->
+                <article class="card">
+                    <img src="assets/images/Periféricos para gamers casuales.png" alt="Periféricos para gamers casuales">
+                    <h3>Gamers Casuales</h3>
+                    <p>Mejora tu experiencia de juego con accesorios accesibles y de calidad.</p>
+                </article>
+                <!-- Tarjeta 2 -->
+                <article class="card">
+                    <img src="assets/images/Equipos de alto rendimiento para streamers.webp" alt="Equipos de alto rendimiento para streamers">
+                    <h3>Pro Gamers & Streamers</h3>
+                    <p>Teclados mecánicos, monitores de 144Hz y sillas ergonómicas.</p>
+                </article>
+                <!-- Tarjeta 3 -->
+                <article class="card">
+                    <img src="assets/images/Cámaras y micrófonos para creadores de contenido.jpg" alt="Cámaras y micrófonos para creadores de contenido">
+                    <h3>Creadores de Contenido</h3>
+                    <p>Dispositivos para transmisiones en vivo y producción audiovisual.</p>
+                </article>
+                <!-- Tarjeta 4 -->
+                <article class="card">
+                    <img src="assets/images/empresas.jpeg" alt="Equipamiento gamer para salas y laboratorios">
+                    <h3>Empresas e Instituciones</h3>
+                    <p>Equipa tus salas gamer o laboratorios de cómputo con nosotros.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Formulario de Contacto -->
+        <section id="contacto" class="contacto">
+            <h2>Solicita Información</h2>
+            <form action="#" method="POST" id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre o Empresa:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Consulta o Cotización:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GamerZone Store. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
